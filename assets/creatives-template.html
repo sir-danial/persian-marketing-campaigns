@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<!-- Starter creative sheet — wired to scripts/ conventions (see references/creatives.md).
+     Replace palette vars, brand name, and copy; add your brand @font-face (keep
+     font-display:block — without it the render uses the Tahoma fallback, fine for
+     drafts only). Every .cr[id] gets a PNG; every .cr[data-gif] also gets a GIF.
+     ids must start with a letter (b970, not 970). -->
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>creatives — قالب استارتر</title>
+<style>
+  /* ===== brand config: change these ===== */
+  :root{
+    --accent:#00E676;          /* رنگ برند (دکمه و عناصر تاکیدی) */
+    --accent-ink:#06140f;      /* رنگ متن روی دکمه */
+    --bg:#0B2240;              /* پس‌زمینه بنر (ثابت! متحرک نشود) */
+    --bg2:#06182E;
+    --text:#E2E8F0;
+    --muted:#9FB6D0;
+  }
+  /* brand font — جایگزین کن؛ font-display:block بماند تا اسکرین‌شات فونت جایگزین را نگیرد
+  @font-face{font-family:"Brand";src:url("fonts/brand.woff2") format("woff2");
+    font-weight:400 800;font-display:block;}
+  */
+  *{box-sizing:border-box;margin:0;padding:0;letter-spacing:0;}  /* صفر = الزامی برای فارسی */
+  body{font-family:"Brand",Tahoma,sans-serif;background:#1a2634;padding:24px;
+    display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;}
+  .wrap{display:flex;flex-direction:column;gap:6px;}
+  .lbl{color:#8aa;font-size:12px;font-family:monospace;direction:ltr;text-align:left;}
+
+  /* ===== creative base ===== */
+  .cr{position:relative;overflow:hidden;color:var(--text);
+    background:linear-gradient(160deg,var(--bg),var(--bg2));
+    display:flex;flex-direction:column;justify-content:center;gap:10px;padding:18px;}
+  .brand{display:flex;align-items:center;gap:7px;font-weight:800;font-size:14px;}
+  .brand .mark{width:18px;height:18px;border-radius:5px;background:var(--accent);}
+  .ttl{font-weight:800;line-height:1.35;}
+  .sub{color:var(--muted);font-size:.72em;line-height:1.6;}
+  .cta{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;
+    background:var(--accent);color:var(--accent-ink);font-weight:800;
+    border-radius:10px;padding:8px 18px;font-size:14px;}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--accent-ink);}
+  .free{position:absolute;top:10px;left:10px;font-size:11px;font-weight:800;
+    color:var(--accent-ink);background:var(--accent);border-radius:99px;padding:2px 10px;}
+
+  /* per-size layout tweaks */
+  #native1 .ttl,#native2 .ttl,#native3 .ttl{font-size:30px;}
+  #b970{flex-direction:row;align-items:center;justify-content:space-between;padding:0 40px;}
+  #b970 .cta,#b728 .cta,#b468 .cta,#b300x100 .cta{align-self:center;}
+  #b970 .ttl{font-size:30px;}
+  #b728,#b468,#b300x100{flex-direction:row;align-items:center;justify-content:space-between;
+    padding:0 18px;}
+  #b728 .ttl{font-size:19px;} #b728 .sub,#b468 .sub,#b300x100 .sub{display:none;}
+  #b468 .ttl{font-size:15px;} #b468 .cta{font-size:12px;padding:5px 12px;}
+  #b300x100 .ttl{font-size:15px;} #b300x100 .cta{font-size:12px;padding:5px 12px;}
+  #b300x250 .ttl{font-size:21px;}
+  #b120x600{text-align:center;align-items:center;}
+  #b120x600 .ttl{font-size:17px;} #b120x600 .cta{align-self:center;font-size:12px;padding:6px 10px;}
+  #b120x600 .sub{display:none;}
+</style>
+</head>
+<body>
+
+<!-- ===== natives: 600x400 — کم‌متن؛ شبکه خودش عنوان/متن کنارش می‌گذارد؛ PNG فقط ===== -->
+<div class="wrap"><div class="cr" id="native1" data-out="native-1_600x400" style="width:600px;height:400px">
+  <span class="free">رایگان</span>
+  <div class="brand"><span class="mark"></span> نام برند</div>
+  <div class="ttl">قلاب اصلی کمپین<br>در دو خط</div>
+  <div class="cta"><span class="dot"></span> رایگان شروع کن</div>
+</div><span class="lbl">native-1 600x400 (PNG only)</span></div>
+
+<div class="wrap"><div class="cr" id="native2" data-out="native-2_600x400" style="width:600px;height:400px">
+  <div class="brand"><span class="mark"></span> نام برند</div>
+  <div class="ttl">زاویهٔ دوم همان پیام</div>
+  <div class="sub">یک ویژوال متفاوت برای A/B — متن کم.</div>
+  <div class="cta"><span class="dot"></span> رایگان شروع کن</div>
+</div><span class="lbl">native-2 600x400 (PNG only)</span></div>
+
+<div class="wrap"><div class="cr" id="native3" data-out="native-3_600x400" style="width:600px;height:400px">
+  <div class="brand"><span class="mark"></span> نام برند</div>
+  <div class="ttl">زاویهٔ سوم — عدد واقعی</div>
+  <div class="sub">مثلاً «۳۰+ ابزار» — فقط آمار واقعی.</div>
+  <div class="cta"><span class="dot"></span> رایگان شروع کن</div>
+</div><span class="lbl">native-3 600x400 (PNG only)</span></div>
+
+<!-- ===== banners: PNG + GIF (data-gif) ===== -->
+<div class="wrap"><div class="cr" id="b970" data-gif data-out="banner_970x250" style="width:970px;height:250px">
+  <div>
+    <div class="brand"><span class="mark"></span> نام برند</div>
+    <div class="ttl">قلاب اصلی کمپین — یک تیتر</div>
+    <div class="sub">یک زیرتیتر کوتاه منفعت‌محور.</div>
+  </div>
+  <div class="cta"><span class="dot"></span> رایگان شروع کن</div>
+</div><span class="lbl">banner 970x250 (PNG+GIF)</span></div>
+
+<div class="wrap"><div class="cr" id="b728" data-gif data-out="banner_728x90" style="width:728px;height:90px">
+  <div class="brand"><span class="mark"></span> نام برند</div>
+  <div class="ttl">قلاب در یک خط</div>
+  <div class="cta"><span class="dot"></span> شروع کن</div>
+</div><span class="lbl">banner 728x90 (PNG+GIF)</span></div>
+
+<div class="wrap"><div class="cr" id="b468" data-gif data-out="banner_468x60" style="width:468px;height:60px">
+  <div class="brand"><span class="mark"></span> برند</div>
+  <div class="ttl">قلاب کوتاه</div>
+  <div class="cta"><span class="dot"></span> شروع</div>
+</div><span class="lbl">banner 468x60 (PNG+GIF)</span></div>
+
+<div class="wrap"><div class="cr" id="b300x250" data-gif data-out="banner_300x250" style="width:300px;height:250px">
+  <div class="brand"><span class="mark"></span> نام برند</div>
+  <div class="ttl">قلاب اصلی کمپین</div>
+  <div class="sub">زیرتیتر کوتاه.</div>
+  <div class="cta"><span class="dot"></span> رایگان شروع کن</div>
+</div><span class="lbl">banner 300x250 (PNG+GIF)</span></div>
+
+<div class="wrap"><div class="cr" id="b300x100" data-gif data-out="banner_300x100" style="width:300px;height:100px">
+  <div class="ttl">قلاب کوتاه</div>
+  <div class="cta"><span class="dot"></span> شروع</div>
+</div><span class="lbl">banner 300x100 (PNG+GIF)</span></div>
+
+<div class="wrap"><div class="cr" id="b120x600" data-gif data-out="banner_120x600" style="width:120px;height:600px">
+  <div class="brand" style="justify-content:center"><span class="mark"></span></div>
+  <div class="ttl">قلاب<br>عمودی<br>کمپین</div>
+  <div class="cta"><span class="dot"></span> شروع</div>
+</div><span class="lbl">banner 120x600 (PNG+GIF)</span></div>
+
+</body>
+</html>
